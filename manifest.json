@@ -1,0 +1,20 @@
+{
+  "name": "Bruno Poggian — Professor de Tecnologia",
+  "short_name": "Bruno Poggian",
+  "description": "Professor de Tecnologia da Informação, especialista em desenvolvimento web, robótica educacional e inteligência artificial aplicada ao ensino.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#14141f",
+  "theme_color": "#f0a63a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/perfil.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

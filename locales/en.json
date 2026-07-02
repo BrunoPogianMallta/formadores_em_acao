@@ -1,0 +1,61 @@
+{
+  "html_lang": "en",
+  "meta_title": "Bruno Poggian — Technology Teacher",
+  "meta_description": "Information Technology teacher specializing in web development, educational robotics, and AI applied to teaching.",
+  "titlebar_path": "portfolio / bruno-poggian /",
+  "controls": {
+    "menu_toggle": "Open navigation menu",
+    "theme_toggle": "Toggle light/dark theme",
+    "lang_label": "Language"
+  },
+  "sidebar": {
+    "explorer": "Explorer",
+    "role": "teacher.it",
+    "contact": "contact",
+    "github": "github",
+    "linkedin": "linkedin"
+  },
+  "hero": {
+    "name": "Bruno Poggian",
+    "cargo": "Information Technology teacher, focused on web development, educational robotics, and artificial intelligence applied to teaching.",
+    "prompt_label": "whoami",
+    "cta_contact": "Get in touch",
+    "cta_skills": "View skills",
+    "about": "With a degree in <strong>Systems Analysis and Development</strong>, I train students and professionals with a focus on computational thinking, web development, and educational technology — always aiming to make technical concepts accessible inside and outside the classroom."
+  },
+  "skills": {
+    "eyebrow": "const skills =",
+    "title": "Areas of Expertise",
+    "cat_web": "web_development",
+    "cat_data": "data_and_versioning",
+    "cat_edu": "educational_technology",
+    "cat_a11y": "inclusion"
+  },
+  "robotics": {
+    "title": "Educational Robotics",
+    "line1": "Robotics in the classroom turns abstract concepts into practical, tangible experiences.",
+    "line2": "Every project is designed to build creativity, teamwork, and logical reasoning.",
+    "comment": "// the goal isn't the robot — it's the reasoning behind it",
+    "line3": "Students learn programming, electronics, and problem-solving in an engaging, collaborative way."
+  },
+  "ai": {
+    "title": "Artificial Intelligence",
+    "docstring": "\"\"\"Using and teaching AI applied to education.\"\"\"",
+    "line1": "I use artificial intelligence to create more personalized and innovative learning experiences.",
+    "line2": "The focus is on helping students and educators use these tools with critical thinking and pedagogical purpose."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "intro": "Available for talks, workshops, and educational consulting in technology, robotics, and AI applied to teaching.",
+    "email_label": "email:",
+    "availability_label": "availability:",
+    "availability_value": "talks · workshops · consulting",
+    "location_label": "location:",
+    "location_value": "Brazil",
+    "cta": "Run contact"
+  },
+  "statusbar": {
+    "branch": "main",
+    "footer": "UTF-8 · English · © 2026 Bruno Poggian"
+  }
+}

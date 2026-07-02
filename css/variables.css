@@ -1,0 +1,59 @@
+/* ===== Design tokens ===== */
+:root,
+html[data-theme="dark"] {
+  --bg-app: #14141f;
+  --bg-sidebar: #101018;
+  --bg-panel: #1b1b29;
+  --bg-panel-raised: #22222f;
+  --border: #2d2d3d;
+  --text: #d8dae6;
+  --text-dim: #757892;
+  --text-faint: #4a4c60;
+  --selection: #f0a63a;
+  --selection-text: #14141f;
+
+  --amber: #f0a63a;
+  --amber-contrast: #1a1406;
+  --teal: #58d3c4;
+  --violet: #b39bf7;
+  --green: #8fd58a;
+  --pink: #ee7fa0;
+
+  --shadow: rgba(0, 0, 0, 0.45);
+  --overlay: rgba(0, 0, 0, 0.5);
+
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 16px;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --bg-app: #eef0f4;
+  --bg-sidebar: #f4f5f8;
+  --bg-panel: #ffffff;
+  --bg-panel-raised: #f3f4f8;
+  --border: #dcdfe6;
+  --text: #1e2130;
+  --text-dim: #565b75;
+  --text-faint: #8a8fa8;
+  --selection: #f0a63a;
+  --selection-text: #1a1406;
+
+  --amber: #b6650a;
+  --amber-contrast: #ffffff;
+  --teal: #0f8578;
+  --violet: #6d43c9;
+  --green: #1f7a3d;
+  --pink: #c23368;
+
+  --shadow: rgba(30, 33, 48, 0.14);
+  --overlay: rgba(20, 22, 32, 0.35);
+
+  color-scheme: light;
+}

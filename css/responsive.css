@@ -1,0 +1,69 @@
+@media (max-width: 860px) {
+  .editor-shell {
+    margin: 0;
+    border-radius: 0;
+    border: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lang-switch .lang-label {
+    display: none;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 50;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    width: 260px;
+    overflow-y: auto;
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .overlay.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: var(--overlay);
+    z-index: 40;
+  }
+
+  .section {
+    padding: 34px 22px 8px;
+  }
+
+  .hero {
+    padding-bottom: 30px;
+  }
+  .hero-photo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .contact-card {
+    align-items: flex-start;
+  }
+
+  .titlebar-path {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .lang-switch {
+    font-size: 0.66rem;
+  }
+  .lang-btn {
+    padding: 7px 8px;
+  }
+}

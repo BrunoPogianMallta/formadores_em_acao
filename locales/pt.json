@@ -1,0 +1,61 @@
+{
+  "html_lang": "pt-BR",
+  "meta_title": "Bruno Poggian — Professor de Tecnologia",
+  "meta_description": "Professor de Tecnologia da Informação, especialista em desenvolvimento web, robótica educacional e inteligência artificial aplicada ao ensino.",
+  "titlebar_path": "portfolio / bruno-poggian /",
+  "controls": {
+    "menu_toggle": "Abrir menu de navegação",
+    "theme_toggle": "Alternar tema claro/escuro",
+    "lang_label": "Idioma"
+  },
+  "sidebar": {
+    "explorer": "Explorador",
+    "role": "professor.ti",
+    "contact": "contato",
+    "github": "github",
+    "linkedin": "linkedin"
+  },
+  "hero": {
+    "name": "Bruno Poggian",
+    "cargo": "Professor de Tecnologia da Informação, com foco em desenvolvimento web, robótica educacional e inteligência artificial aplicada ao ensino.",
+    "prompt_label": "whoami",
+    "cta_contact": "Falar comigo",
+    "cta_skills": "Ver habilidades",
+    "about": "Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong>, atuo na formação de estudantes e profissionais com foco em pensamento computacional, desenvolvimento web e tecnologias educacionais — sempre buscando tornar conceitos técnicos acessíveis dentro e fora da sala de aula."
+  },
+  "skills": {
+    "eyebrow": "const habilidades =",
+    "title": "Áreas de Conhecimento",
+    "cat_web": "desenvolvimento_web",
+    "cat_data": "dados_e_versionamento",
+    "cat_edu": "educacao_tecnologica",
+    "cat_a11y": "inclusao"
+  },
+  "robotics": {
+    "title": "Robótica Educacional",
+    "line1": "A robótica em sala de aula transforma conceitos abstratos em experiências práticas e tangíveis.",
+    "line2": "Cada projeto é construído para desenvolver criatividade, trabalho em equipe e raciocínio lógico.",
+    "comment": "// o objetivo não é o robô — é o raciocínio por trás dele",
+    "line3": "Estudantes aprendem programação, eletrônica e resolução de problemas de forma envolvente e colaborativa."
+  },
+  "ai": {
+    "title": "Inteligência Artificial",
+    "docstring": "\"\"\"Uso e ensino de IA aplicada à educação.\"\"\"",
+    "line1": "Utilizo inteligência artificial para criar experiências de aprendizagem mais personalizadas e inovadoras.",
+    "line2": "O foco está em ajudar estudantes e educadores a usar essas ferramentas com senso crítico e propósito pedagógico."
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "intro": "Disponível para palestras, workshops e consultoria educacional em tecnologia, robótica e inteligência artificial aplicada ao ensino.",
+    "email_label": "email:",
+    "availability_label": "disponibilidade:",
+    "availability_value": "palestras · workshops · consultoria",
+    "location_label": "localizacao:",
+    "location_value": "Brasil",
+    "cta": "Executar contato"
+  },
+  "statusbar": {
+    "branch": "main",
+    "footer": "UTF-8 · Português (Brasil) · © 2026 Bruno Poggian"
+  }
+}
